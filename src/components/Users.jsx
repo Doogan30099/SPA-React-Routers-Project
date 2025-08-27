@@ -28,10 +28,10 @@ function Users() {
         <ul>
           {users.map((user) => (
             <li key={user.id}>
-              <P><b>Name:</b> {user.name}</P>
-              <P><b>Email:</b> {user.email}</P>
-              <P><b>Phone:</b> {user.phone}</P>
-              <Link to={`/user-todos/${user.id}`}>Todo List</Link>
+              <p><b>Name:</b> {user.name}</p>
+              <p><b>Email:</b> {user.email}</p>
+              <p><b>Phone:</b> {user.phone}</p>
+              <Link to={`/User-todos/${user.id}`}>Todo List</Link>
             </li>
           ))}
         </ul>
